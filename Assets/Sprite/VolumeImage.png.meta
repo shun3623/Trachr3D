@@ -1,0 +1,259 @@
+fileFormatVersion: 2
+guid: 2b07836e6b288244d8310fdfb16f1c95
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VolumeImage_8
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 0
+        width: 1471
+        height: 979
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea1b946463ec0564eb53cc49dff5d3fb
+      internalID: -1742318149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 84069df3cf6e3a545a0e221d90b9ec95
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      VolumeImage_0: -1795127823
+      VolumeImage_1: -2122459004
+      VolumeImage_10: 1906502372
+      VolumeImage_100: 1610609118
+      VolumeImage_101: -1753293241
+      VolumeImage_102: -442686612
+      VolumeImage_103: -267659235
+      VolumeImage_104: 1197550901
+      VolumeImage_11: 1978964564
+      VolumeImage_12: 1211147494
+      VolumeImage_13: -1987185162
+      VolumeImage_14: -1607707981
+      VolumeImage_15: 1630525997
+      VolumeImage_16: 353576244
+      VolumeImage_17: 1417809257
+      VolumeImage_18: -286358170
+      VolumeImage_19: 1098792601
+      VolumeImage_2: -594791954
+      VolumeImage_20: 169581789
+      VolumeImage_21: 1148610157
+      VolumeImage_22: -43852718
+      VolumeImage_23: -1454605856
+      VolumeImage_24: -154116704
+      VolumeImage_25: -708727997
+      VolumeImage_26: 1741665247
+      VolumeImage_27: -1085963796
+      VolumeImage_28: -486989128
+      VolumeImage_29: -1861170931
+      VolumeImage_3: -1877708576
+      VolumeImage_30: 605668881
+      VolumeImage_31: 1593017286
+      VolumeImage_32: 290287652
+      VolumeImage_33: 159255136
+      VolumeImage_34: -179183522
+      VolumeImage_35: 1642690237
+      VolumeImage_36: 394142132
+      VolumeImage_37: 1276170888
+      VolumeImage_38: -1970662733
+      VolumeImage_39: 134288449
+      VolumeImage_4: -2134684845
+      VolumeImage_40: 1660195596
+      VolumeImage_41: 182130467
+      VolumeImage_42: -2014724958
+      VolumeImage_43: 2147395573
+      VolumeImage_44: 2048299904
+      VolumeImage_45: -843582795
+      VolumeImage_46: -1292273534
+      VolumeImage_47: -152422667
+      VolumeImage_48: 1785856967
+      VolumeImage_49: 2060790917
+      VolumeImage_5: -1905875065
+      VolumeImage_50: 800045114
+      VolumeImage_51: -2145193487
+      VolumeImage_52: 1523639218
+      VolumeImage_53: 144608738
+      VolumeImage_54: 1448408530
+      VolumeImage_55: 405609937
+      VolumeImage_56: -1176396204
+      VolumeImage_57: -401366471
+      VolumeImage_58: -487768794
+      VolumeImage_59: -1510796285
+      VolumeImage_6: 353884494
+      VolumeImage_60: 1318037796
+      VolumeImage_61: 800388910
+      VolumeImage_62: -1142034571
+      VolumeImage_63: 874717664
+      VolumeImage_64: -50167008
+      VolumeImage_65: 395395261
+      VolumeImage_66: 471126884
+      VolumeImage_67: 1688411446
+      VolumeImage_68: -1347784210
+      VolumeImage_69: -528793711
+      VolumeImage_7: -857376907
+      VolumeImage_70: -1320285302
+      VolumeImage_71: -1175966435
+      VolumeImage_72: 344635906
+      VolumeImage_73: -967523635
+      VolumeImage_74: 1001148924
+      VolumeImage_75: -1994857138
+      VolumeImage_76: -397229208
+      VolumeImage_77: 1144572261
+      VolumeImage_78: 1844858598
+      VolumeImage_79: 658085025
+      VolumeImage_8: -1742318149
+      VolumeImage_80: -1504481417
+      VolumeImage_81: -990694595
+      VolumeImage_82: -1726751658
+      VolumeImage_83: 688327742
+      VolumeImage_84: -285854881
+      VolumeImage_85: 1993470237
+      VolumeImage_86: 348043815
+      VolumeImage_87: -1260276810
+      VolumeImage_88: 716157926
+      VolumeImage_89: 848711837
+      VolumeImage_9: 2027838475
+      VolumeImage_90: -281543442
+      VolumeImage_91: 863121508
+      VolumeImage_92: -1268777426
+      VolumeImage_93: 1309636494
+      VolumeImage_94: 340972640
+      VolumeImage_95: 685173215
+      VolumeImage_96: -573316280
+      VolumeImage_97: 1725300915
+      VolumeImage_98: -1226777401
+      VolumeImage_99: 203406516
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
